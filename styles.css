@@ -13,25 +13,20 @@
             padding: 20px;
             text-align: center;
         }
-        .menu{
-            background-color: #008359;
+       .nav{
+            background-color: black;
             width: 100%;
-            height: 30px;
         }
-        .menu ul{
-            list-style: none;
-            padding: 10px;
-            margin: auto;
+        .nav ul li{
+            display: inline-block;
+            margin-right: 5px;
+            color: #ffffff;
+            font-size: 10px;
+            padding: 5px;
         }
-        .menu ul li{
-           display: inline-block;
-           margin-right: 10px;
-           color: #ffffff;
-           font-size: 15px;
-        }
-        .menu ul li:hover{
+        .nav ul li:hover{
             color: #72727200;
-            background-color: #006e53;
+            background-color: #333333;
             cursor: pointer;
         }
         .container{
@@ -74,7 +69,7 @@
           .best-seller{
             display: grid;
             gap: 10px;
-            grid: auto/auto auto auto auto auto;
+            grid-template-columns: auto, auto, auto, auto;
         }
         .title{
             font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
@@ -125,3 +120,48 @@
             color: #ffffff;
             cursor: pointer;
         }
+        .hamburger{
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 4px;
+        }
+        .hamburger .line{
+            width: 20px;
+            height: 3px;
+            background-color: #ffffff;
+            margin: 4px;
+        }
+        #nav-toggle{
+            display: none;
+        }
+
+        @media screen and (max-width: 800px){
+            .container{
+                width: 70%;
+            }
+            .detail-product{
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            .detail-product img{
+                width: 100%;
+            }
+            .detail-product .desc-product{
+                width: 100%;
+            }
+            .hamburger{
+                display: flex;
+            }
+            .menu ul{
+                display: none;
+            }
+            #nav-toggle:checked + label + ul{
+                display: flex;
+                flex-direction: column;
+                margin-left: -5x ;
+            }
+         }
+
+        
